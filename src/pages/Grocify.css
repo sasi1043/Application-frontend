@@ -1,0 +1,25 @@
+.footer{
+    background-color:darkgray;
+    color: black;
+}
+.cart-img{
+    margin-top: 30px;
+    border-radius: 50px;
+    border: 4px dotted lightcoral;
+}
+.loginform{
+    height: 600px;
+  
+    background-color:aquamarine;
+    border-radius: 40px;
+}
+.btn-reg{
+    width: 250px;
+}
+.logintxt{
+    padding-top: 30px;
+}
+.footer{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
